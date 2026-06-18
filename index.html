@@ -1,0 +1,99 @@
+<html>
+    <head>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: aliceblue;
+                margin: 20px;
+                text-align: center;
+                padding: 20px;
+
+
+            }
+            h1 {
+                color: #333;
+            }
+            .zone {
+                margin: 10px 0;
+                padding: 10px 15px;
+                background-color: #fff;
+                border: 1px solid #ccc;
+                margin:6px 0;
+                text-align: left;
+                border-radius: 6px;
+
+            }
+            .total animals {
+                font-weight: bold;
+            }
+            #zoo {
+                border: 2px solid #ffa500;
+                margin-top: 20px;
+                padding: 20px;
+                background-color: #f9f9f9;
+               border-radius: 10px;
+               background-color: lightblue;
+            }
+                button {
+                    padding: 10px 20px;
+                    font-size: 16px;
+                    background-color: #ffa500;
+                    color: white;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+                button:hover {
+                    background-color: #ff8c00;
+                }
+
+
+        </style>
+    </head>
+    <body>
+       <h1>My Zoo</h1>
+         <p>Welcome to my zoo! We have a variety of animals for you to see.</p>
+            <h2>Animals</h2>
+            <ul>
+                <li>Lions</li>
+                <li>Tigers</li>
+                <li>Bears</li>
+                <li>Giraffes</li>
+                <li>Elephants</li>
+            </ul>
+                <h2>Hours of Operation</h2>
+                <p>We are open from 9am to 5pm every day.</p>
+                <h2>Admission Prices</h2>
+                <p>Adults: $20</p>
+                <p>Children: $10</p>
+                <p>Seniors: $15</p>
+                <h2>Contact Information</h2>
+                <p>Email: info@myzoo.com</p>
+                <p>Phone: (123) 456-7890</p>
+            </ul>
+            <p>We hope to see you soon at My Zoo!</p>
+            <div>
+                <h2>Location</h2>
+                <p>123 Zoo Lane, Animal City, USA</p>
+            </div>
+            <div id="zoo">
+             <div class="zone">Zone 1: <span id="zone1"></span></div>
+            <div class="zone">Zone 2: <span id="zone2"></span></div>
+            <div class="zone">Zone 3: <span id="zone3"></span></div>
+            <div class="total animals">Total Animals: <span id="total"></span></div>
+        </div>
+        <br>
+        <button onclick="OpenZoo()">Open The Zoo!</button>
+        <p id="zoo-status"></p>
+        <script>
+            function OpenZoo() {
+                document.getElementById("zoo-status").innerHTML = "The zoo is now open!";
+                document.getElementById("zone1").innerHTML = "Lions, Tigers, Bears";
+                document.getElementById("zone2").innerHTML = "Giraffes, Elephants";
+                document.getElementById("zone3").innerHTML = "Monkeys, Zebras";
+                document.getElementById("total").innerHTML = "7";
+                document.getElementById("zoo").style.background = "lightgreen";
+            }
+        </script>
+    </body>
+</html>
